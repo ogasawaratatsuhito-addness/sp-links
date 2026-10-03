@@ -5,12 +5,21 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="refresh" content="0;url=https://www.addness.com/invite/qCrVjgWJ">
 <title>移動しています</title>
-<script>location.replace("https://www.addness.com/invite/qCrVjgWJ");</script>
+<script id="target" type="application/json">{"url": "https://www.addness.com/invite/qCrVjgWJ", "expires": "2026-10-16T12:20:50Z"}</script>
 </head>
 <body>
-<p>Addnessの招待ページへ移動しています…</p>
-<p><a href="https://www.addness.com/invite/qCrVjgWJ">移動しない場合はこちら</a></p>
+<p id="msg">Addnessの招待ページへ移動しています…</p>
+<noscript>
+<p><a href="https://www.addness.com/invite/qCrVjgWJ">Addnessの招待ページを開く</a></p>
+<p>このリンクの有効期限は 10/16 21:20（日本時間）です。期限を過ぎている場合は、お手数ですが、サポートLINEからお知らせください。</p>
+</noscript>
+<script>
+(function () {
+  var t = JSON.parse(document.getElementById("target").textContent);
+  if (Date.now() < Date.parse(t.expires)) { location.replace(t.url); }
+  else { document.getElementById("msg").textContent = "ただいま参加リンクを更新しています。お手数ですが、サポートLINEからお知らせください。"; }
+})();
+</script>
 </body>
 </html>
